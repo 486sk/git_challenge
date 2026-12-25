@@ -6,13 +6,13 @@
       "top_base": 0,
       "max_grass": 3,
       "day": "2026-12-25",
-      "day_commits": 0,
-      "day_top": false,
+      "day_commits": 4,
+      "day_top": true,
       "last_success": {
         "date": "2026-12-25",
-        "commits": 0,
-        "additions": 0,
-        "deletions": 0,
+        "commits": 4,
+        "additions": 1493,
+        "deletions": 2,
         "is_estimate": false,
         "is_partial": false
       }
